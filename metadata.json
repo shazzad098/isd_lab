@@ -1,0 +1,7 @@
+{
+  "name": "Sentient Dashboard",
+  "description": "A minimalist, AI-powered attendance and behavior monitoring dashboard designed for academic and corporate environments.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
